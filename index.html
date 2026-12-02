@@ -1,0 +1,224 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#100719">
+<title>For My Sarauniya 💜</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#100719;color:#fff;
+ font-family:Georgia,serif;overflow-x:hidden;
+}
+#sky{
+ position:fixed;inset:0;width:100%;height:100%;
+ z-index:0;pointer-events:none;
+}
+main{position:relative;z-index:1;text-align:center;padding:35px 17px 65px}
+h1{font-size:clamp(27px,7vw,42px);color:#ffd8ef;font-weight:normal}
+.intro{color:#e9c8e6;line-height:1.8;font-size:15px}
+.scene{
+ position:relative;width:100%;max-width:430px;height:370px;
+ margin:25px auto 15px;
+}
+.teddy{
+ position:absolute;top:95px;width:125px;height:170px;
+ opacity:0;transform:translateY(45px) scale(.5);
+ animation:appear 2.5s ease forwards;
+}
+.teddy.left{left:8%}
+.teddy.right{right:8%;animation-delay:1.2s}
+.ear{
+ position:absolute;top:0;width:48px;height:48px;
+ background:#c88b9d;border:5px solid #f1c1c9;
+ border-radius:50%;
+}
+.ear.one{left:8px}.ear.two{right:8px}
+.head{
+ position:absolute;top:15px;left:10px;width:105px;height:100px;
+ background:radial-gradient(circle at 35% 25%,#ffe1d9,#c88b9d 75%);
+ border-radius:48% 48% 45% 45%;
+ box-shadow:0 0 25px #e99cbd55;
+}
+.body{
+ position:absolute;top:100px;left:13px;width:100px;height:95px;
+ background:radial-gradient(circle at 35% 20%,#f6c8cb,#b9788d 80%);
+ border-radius:48% 48% 35% 35%;
+}
+.belly{
+ position:absolute;top:23px;left:22px;width:56px;height:53px;
+ border-radius:50%;background:#f5d6d0;
+}
+.eye{
+ position:absolute;top:47px;width:7px;height:9px;
+ background:#432532;border-radius:50%;
+}
+.eye.a{left:35px}.eye.b{right:35px}
+.muzzle{
+ position:absolute;top:61px;left:39px;width:28px;height:20px;
+ background:#f8d9d3;border-radius:50%;
+}
+.nose{
+ position:absolute;top:65px;left:49px;width:9px;height:7px;
+ background:#744352;border-radius:50%;
+}
+.heart{
+ position:absolute;top:110px;left:50%;transform:translateX(-50%);
+ font-size:48px;color:#ff7eae;
+ opacity:0;animation:heartAppear 1.5s 3.2s forwards,beat 1.1s 4.7s infinite;
+ filter:drop-shadow(0 0 15px #ff559b);
+}
+.rose{
+ position:absolute;font-size:35px;opacity:0;
+ animation:roseIn 1.6s ease forwards;
+}
+.r1{left:5%;top:265px;animation-delay:4s}
+.r2{right:5%;top:265px;animation-delay:4.5s}
+.r3{left:42%;top:12px;animation-delay:5s}
+.sparkle{position:absolute;color:#ffe0f2;opacity:0;animation:twinkle 2s infinite}
+@keyframes appear{
+ to{opacity:1;transform:translateY(0) scale(1)}
+}
+@keyframes heartAppear{to{opacity:1}}
+@keyframes beat{
+ 0%,100%{scale:1}
+ 15%{scale:1.23}
+ 30%{scale:1}
+ 45%{scale:1.16}
+}
+@keyframes roseIn{to{opacity:1;transform:translateY(-8px) rotate(-8deg)}}
+@keyframes twinkle{0%,100%{opacity:.15;transform:scale(.7)}50%{opacity:1;transform:scale(1.3)}}
+.letter{
+ max-width:470px;margin:30px auto 0;padding:25px 20px;
+ border:1px solid #b97da55c;border-radius:22px;
+ background:#ffffff0b;box-shadow:0 0 35px #b54c8530;
+ opacity:0;transform:translateY(25px);
+ transition:1.5s ease;
+}
+.letter.show{opacity:1;transform:translateY(0)}
+.letter h2{font-size:27px;color:#ffd1e9;font-weight:normal}
+.letter p{font-size:16px;line-height:1.95;color:#f4dfed}
+.signature{font-size:21px;color:#ffb7d7;margin-top:24px}
+button{
+ border:1px solid #e7a5c9;background:#9c4775;color:white;
+ padding:14px 24px;border-radius:30px;font-size:15px;
+ margin:20px auto;cursor:pointer;font-family:inherit;
+ box-shadow:0 0 20px #d65b9b44;
+}
+.small{font-size:12px;color:#cba9c5}
+</style>
+</head>
+<body>
+<canvas id="sky"></canvas>
+<main>
+ <h1>For My Sarauniya 💜</h1>
+ <p class="intro">
+ A little universe made with love...<br>
+ because someone as beautiful as you deserves something special.
+ </p>
+
+ <div class="scene" id="scene">
+  <div class="teddy left">
+   <div class="ear one"></div><div class="ear two"></div>
+   <div class="head">
+    <i class="eye a"></i><i class="eye b"></i>
+    <div class="muzzle"></div><div class="nose"></div>
+   </div>
+   <div class="body"><div class="belly"></div></div>
+  </div>
+  <div class="teddy right">
+   <div class="ear one"></div><div class="ear two"></div>
+   <div class="head">
+    <i class="eye a"></i><i class="eye b"></i>
+    <div class="muzzle"></div><div class="nose"></div>
+   </div>
+   <div class="body"><div class="belly"></div></div>
+  </div>
+  <div class="heart">♥</div>
+  <div class="rose r1">🌹</div>
+  <div class="rose r2">🌹</div>
+  <div class="rose r3">🌸</div>
+ </div>
+
+ <p class="intro">Two little bears, one beautiful heart, and a sky full of love. 🧸</p>
+ <button onclick="openLetter()">Open your little love letter 💌</button>
+
+ <section class="letter" id="letter">
+  <h2>My Hayati, ❤️</h2>
+  <p>
+   If I could gather every beautiful star in the sky,
+   I would arrange them just to remind you how special you are to me.
+  </p>
+  <p>
+   You have become such a precious part of my life.
+   Your presence, your care, your support, and even the little things
+   you do mean more to me than I can fully explain.
+  </p>
+  <p>
+   I don't just want beautiful moments with you.
+   I want the ordinary days too: the laughter, the conversations,
+   the quiet evenings, the little disagreements we overcome,
+   and the countless memories we will make together.
+  </p>
+  <p>
+   I want to keep choosing you with kindness, honesty,
+   patience, and sincerity. I want us to keep putting Allah first
+   and building something beautiful upon His blessings.
+  </p>
+  <p>
+   May Allah make our journey to Nikkah easy,
+   bless our future home with tranquillity,
+   and allow us to grow old together in love, faith, and mercy,
+   if it is best for us.
+  </p>
+  <p>
+   You are my beautiful Sarauniya.
+   My Queen. My Hayati.
+   And I love you more than these little words can express.
+  </p>
+  <div class="signature">Forever making dua for us. 💜</div>
+  <p class="small">With all my love — Muhammad</p>
+  <p>🤲 Ameen.</p>
+ </section>
+</main>
+
+<script>
+const canvas=document.getElementById("sky");
+const ctx=canvas.getContext("2d");
+let stars=[];
+function resize(){
+ canvas.width=innerWidth*devicePixelRatio;
+ canvas.height=innerHeight*devicePixelRatio;
+ ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0);
+ stars=Array.from({length:180},()=>({
+  x:Math.random()*innerWidth,
+  y:Math.random()*innerHeight,
+  r:Math.random()*1.5+.3,
+  a:Math.random(),
+  speed:Math.random()*.015+.003
+ }));
+}
+resize();addEventListener("resize",resize);
+function draw(){
+ ctx.clearRect(0,0,innerWidth,innerHeight);
+ for(const s of stars){
+  s.a+=s.speed;
+  let opacity=.25+.65*(.5+.5*Math.sin(s.a));
+  ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,Math.PI*2);
+  ctx.fillStyle=`rgba(255,220,244,${opacity})`;
+  ctx.shadowBlur=8;ctx.shadowColor="#e99bc8";ctx.fill();
+ }
+ requestAnimationFrame(draw);
+}
+draw();
+
+function openLetter(){
+ const letter=document.getElementById("letter");
+ letter.classList.add("show");
+ setTimeout(()=>letter.scrollIntoView({behavior:"smooth",block:"start"}),150);
+}
+</script>
+</body>
+</html>
